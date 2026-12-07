@@ -1,0 +1,24 @@
+# Local Unity state and generated IDE files
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/Obj/
+/MemoryCaptures/
+/Recordings/
+/*.csproj
+/*.sln
+/*.slnx
+
+# The Windows player is included. Unity generates these backups for debugging.
+/Builds/**/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/Builds/**/*_BurstDebugInformation_DoNotShip/
+
+# Local OS metadata and the course report
+.DS_Store
+._*
+__MACOSX/
+__MACOSX.meta
+Thumbs.db
+Bao_cao_Dungeon_of_Darkness*.docx
+Bao_cao_Dungeon_of_Darkness*.pdf
